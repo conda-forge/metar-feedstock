@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.2"
+  version: "2.0.3"
 
 package:
   name: metar
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/metar/metar-${{ version }}.tar.gz
-  sha256: 8cf3b11906ead3103255964faf06905b50ddbd508d7c0d924d2ef8000bf82b80
+  sha256: 523318c3cf55b5e904e89455e0e653a7f283079d1c6b69bac47569e3530f7219
 
 build:
   number: 0
